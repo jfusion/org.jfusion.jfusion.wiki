@@ -13,7 +13,7 @@ Cookie domain
   * **http://.site2.com** (this would make the cookies with the cookie domain ".site2.com")
   * **https://.site2.com** (same as **http://.site2.com** but using SSL)
 
-Note the %%http://%% or %%https://%% in front of the cookie domain normaly it would not be there, it is the http.. that tell jfusion to use cross domain login or not.
+Note the **http://** or **https://** in front of the cookie domain normaly it would not be there, it is the http.. that tell jfusion to use cross domain login or not.
 
 #Api Configuration
 The api file can be found in components/com_jfusion/jfusionapi.php
