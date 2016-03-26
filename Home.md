@@ -6,8 +6,8 @@ JFusion is a free GPL Extension for the award winning Content Management System 
 
 #Policies
  
-  * **[[Plugin Creation Policy]]**
-  * **[[Support Policy]]**
+  * **[[General Plugin Creation Policy]]**
+  * **[[General Support Policy]]**
 
 #Versions
 
@@ -15,16 +15,16 @@ JFusion is a free GPL Extension for the award winning Content Management System 
 
 #Technical Documentation
 
-  * **[[cURL Dual Login Explanation and Configuration]]**
-  * **[[Login Checker Deciphering Valuable Information]]**
-  * **[[User Group Synchronization]]**
-  * **[[Two Joomla Setup]]**
-  * **[[Cross Domain Login]]**
+  * **[[cURL Dual Login Explanation and Configuration|General cURL Dual Login Explanation and Configuration]]**
+  * **[[Login Checker Deciphering Valuable Information|General Login Checker Deciphering Valuable Information]]**
+  * **[[User Group Synchronization|General User Group Synchronization]]**
+  * **[[Two Joomla Setup|General Two Joomla Setup]]**
+  * **[[Cross Domain Login|General Cross Domain Login]]**
 
 #Developers Documentation
 
-  * **[[Development Introduction]]**
+  * **[[Development Introduction|General Development Introduction]]**
 
 #3rd Party Integration
 
-  * **[[AEC Integration]]**
+  * **[[AEC Integration|General AEC Integration]]**
