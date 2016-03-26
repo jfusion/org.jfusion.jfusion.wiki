@@ -27,4 +27,4 @@ JFusion is a free GPL Extension for the award winning Content Management System 
 
 ====== 3rd Party Integration ======
 
-  * **[[integration:aec|AEC Integration]]**
+  * **[[AEC Integration]]**
