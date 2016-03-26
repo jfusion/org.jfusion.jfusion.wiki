@@ -2,7 +2,7 @@
 
 ##Requirements
 
-Before proceeding ahead with the installation it would be a good idea to check whether or not your server meets the requirements necessary to run JFusion. [[Requirements|Jfusion2.x Requirements]].
+Before proceeding ahead with the installation it would be a good idea to check whether or not your server meets the requirements necessary to run JFusion. [[Requirements|Jfusion 2.x Requirements]].
 
 ##Basic Installation
 
