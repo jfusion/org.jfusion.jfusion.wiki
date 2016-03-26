@@ -15,7 +15,7 @@ JFusion is a free GPL Extension for the award winning Content Management System 
 
 #Technical Documentation
 
-  * **[[cURL Dual Login Explanation and Configuration|General cURL Dual Login Explanation and Configuration]]**
+  * **[[cURL Dual Login Explanation and Configuration|General cURL Dual Login]]**
   * **[[Login Checker Deciphering Valuable Information|General Login Checker Deciphering Valuable Information]]**
   * **[[User Group Synchronization|General User Group Synchronization]]**
   * **[[Two Joomla Setup|General Two Joomla Setup]]**
