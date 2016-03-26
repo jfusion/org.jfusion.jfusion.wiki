@@ -6,7 +6,7 @@ The JFusion team is busy managing the core and the existing plugin(s). As a resu
 
   * Hire a JFusion developer to do the job. This route basically involves paying for the time the developer invests into developing the plugin for you. We are still discussing the finer details of the Paid Plugin idea i.e. how can a number of individual request for one and collectively to get a plugin created but thought it would be great to clear up some air on how to go about this process.
 
-  * Code your own Plugin using our powerful framework. Start reading [[Development Introduction]]
+  * Code your own Plugin using our powerful framework. Start reading [[Development Introduction|General Development Introduction]]
 
 In case you are interested in the second approach that is hiring one of the JFusion's developers you can contact
 * Imran at imran@jfusion.org
