@@ -1,6 +1,6 @@
 #Installation and Upgrades
 
-  * **[[Requirements]]**
+  * **[[Jfusion 2.x Requirements]]**
   * **[[Installation Guide]]**
     * **[[Uploading Package]]**
     * **[[Configuring a JFusion Plugin]]**
