@@ -1,7 +1,7 @@
 #Installation and Upgrades
 
-  * **[[Jfusion 2.x Requirements|Requirements]]**
-  * **[[Jfusion 2.x Installation Guide|Installation Guide]]**
+  * **[[Requirements|Jfusion 2.x  Requirements]]**
+  * **[[Installation Guide|Jfusion 2.x Installation Guide]]**
     * **[[Uploading Package]]**
     * **[[Configuring a JFusion Plugin]]**
     * **[[Performing a User Sync]]**
