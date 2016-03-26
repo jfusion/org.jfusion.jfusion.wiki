@@ -11,7 +11,7 @@ JFusion is a free GPL Extension for the award winning Content Management System 
 
 #Versions
 
-  * **[[Jfusion Documentation|Jfusion 2.x]]**
+  * **[[Jfusion 2.x|Jfusion 2.x]]**
 
 #Technical Documentation
 
