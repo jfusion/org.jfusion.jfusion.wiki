@@ -7,7 +7,6 @@ JFusion is a free GPL Extension for the award winning Content Management System 
 ====== Policies ======
  
   * **[[policy:plugin_creation|Plugin Creation Policy]]**
-  * **[[policy:git_support|GIT Support Policy]]**
   * **[[policy:support|Support Policy]]**
 
 ====== Versions ======
