@@ -7,15 +7,7 @@ Requirements for JFusion are as follows;
   * cURL Library for PHP (necessary for some plugins to perform correctly, and jfusion functions)
 
 ##Software Integrations That Require cURL
-dokuwiki\\
-joomla_ext\\
-Magento\\
-Moodle\\
-osCommerce\\
-smf\\
-smf2\\
-vBulletin\\
-WordPress\\
+dokuwiki / joomla_ext / Magento / Moodle / osCommerce / smf / smf2 / vBulletin / WordPress
 
 #Recommendations
   * PHP memory limit at least 32 megabytes. (This is mainly a problem when running in the frameless mode. Frameless is like running two programs at once. When running without frameless, the default 16 megabytes should be enough.)
