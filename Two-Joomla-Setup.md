@@ -13,7 +13,3 @@ That's all there is to it. Logging in to the master should log you in to the sla
   - If all works, go to jFusions cpanel and enable jFusion.
 
 It can be this simple, really. Most problems come from people wanting to use subdomains. You can do that after following the above instructions and then using apaches mod_rewrite. Stuff for experts though.
-
-Please see this post in the forums for more info:
-
-http://www.jfusion.org/index.php/forums/viewtopic.php?p=23681#p23681
