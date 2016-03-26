@@ -28,7 +28,7 @@ Work in Progress. Please bear with us. :)
 #Visual Integration
 
   * **[[Guide|Jfusion 2.x Visual Integration Guide]]**
-  * **[[Setting up Menu Links|Jfusion 2.x Setting up Menu Links]]**
+  * **[[Setting up Menu Links|Jfusion 2.x Visual Integration Menu Links]]**
   * **[[Additional Frameless Information|Jfusion 2.x Additional Frameless Information]]**
   * **[[Web View|Jfusion 2.x Web View]]**
 
