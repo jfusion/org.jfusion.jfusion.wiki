@@ -35,9 +35,7 @@ Work in Progress. Please bear with us. :)
 #Plugin Specific Docs
 
   * **[[joomla_int|Jfusion 2.x Plugins joomla_int]]**
-
-##DokuWiki
-  * **[[Configuration Options|Jfusion 2.x DokuWiki  Configuration Options]]**
+  * **[[DokuWiki|Jfusion 2.x Plugins dokuwiki]]**
 
 ##eFront
   * **[[Before you begin|Jfusion 2.x eFront Before you begin]]**
