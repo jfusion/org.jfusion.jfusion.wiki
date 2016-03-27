@@ -36,14 +36,11 @@ Work in Progress. Please bear with us. :)
 
   * **[[joomla_int|Jfusion 2.x Plugins joomla_int]]**
   * **[[DokuWiki|Jfusion 2.x Plugins dokuwiki]]**
+  * **[[eFront|Jfusion 2.x Plugins eFront]]**
+    * **[[Before you begin|Jfusion 2.x Plugins eFront Before you begin]]**
+  * **[[Gallery2|Jfusion 2.x Plugins Gallery2]]**
+    * **[[Gallery3|Jfusion 2.x Plugins Gallery2 Gallery3]]**
 
-##eFront
-  * **[[Before you begin|Jfusion 2.x eFront Before you begin]]**
-  * **[[Configuration Options|Jfusion 2.x eFront Configuration Options]]**
-
-##Gallery2
-  * **[[Configuration Options|Gallery2 Configuration Options]]**
-  * **[[Gallery3|Gallery2 Gallery3]]**
 
 ##Magento
   * **[[Before you begin|Jfusion 2.x Magento Before you begin]]**
