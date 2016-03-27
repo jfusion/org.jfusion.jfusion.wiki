@@ -78,7 +78,7 @@ Should we use a HTTP-only cookie? This depends on the settings in Joomla and int
 #Mod/Plugin
 
 #JFusion menu Itemid to redirect to
-Choose a JFusion menu item to be used to generate correct URLs for the Frameless Integration and Redirect Plugin.  Required if enabling the Frameless Integration or Redirect Plugins. [[jfusion1.x:visual_integration:setting_up_menu_links| Check this article on how to set a Menu Link for JFusion.]]
+Choose a JFusion menu item to be used to generate correct URLs for the Frameless Integration and Redirect Plugin.  Required if enabling the Frameless Integration or Redirect Plugins. [[Check this article on how to set a Menu Link for JFusion.|Jfusion 2.x Visual Integration Menu Links]]
 
 ##Redirection Mod
 This plugin redirects users who browse directly to the forum to Joomla's frameless equivalent.  Note: This will not work for wrapper integration as it will cause a never ending loop.  If you change the menu item, toggle SEF and or SEF mode, you must reinstall this plugin.
