@@ -34,8 +34,7 @@ Work in Progress. Please bear with us. :)
 
 #Plugin Specific Docs
 
-##Joomla_int
-  * **[[Configuration Options|Jfusion 2.x Joomla_int Configuration Options]]**
+  * **[[joomla_int|Jfusion 2.x Plugins joomla_int]]**
 
 ##DokuWiki
   * **[[Configuration Options|Jfusion 2.x DokuWiki  Configuration Options]]**
