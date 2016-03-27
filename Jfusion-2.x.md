@@ -39,7 +39,6 @@ Work in Progress. Please bear with us. :)
   * **[[eFront|Jfusion 2.x Plugins eFront]]**
     * **[[Before you begin|Jfusion 2.x Plugins eFront Before you begin]]**
   * **[[Gallery2|Jfusion 2.x Plugins Gallery2]]**
-    * **[[Gallery3|Jfusion 2.x Plugins Gallery2 Gallery3]]**
 
 
 ##Magento
