@@ -39,16 +39,13 @@ Work in Progress. Please bear with us. :)
   * **[[eFront|Jfusion 2.x Plugins eFront]]**
     * **[[Before you begin|Jfusion 2.x Plugins eFront Before you begin]]**
   * **[[Gallery2|Jfusion 2.x Plugins Gallery2]]**
-
-
-##Magento
-  * **[[Before you begin|Jfusion 2.x Magento Before you begin]]**
-  * **[[Configuration Options|Jfusion 2.x Magento Configuration Options]]**
-  * **[[Setting up cookies in Magento(draft in progress)|Jfusion 2.x Magento Setting up cookies in Magento(draft in progress)]]**
-  * **[[Configuring the API user and Key in Magento (draft in progress - 90% done)|Jfusion 2.x Magento Configuring the API user and Key in Magento (draft in progress - 90% done)]]**
-  * **[[Disabling the 'validate REMOTE_ADDR' setting in Magento|Jfusion 2.x Magento Disabling the 'validate REMOTE_ADDR' setting in Magento]]**
-  * **[[How to disable the user registration in Magento?|Jfusion 2.x Magento How to disable the user registration in Magento?]]**
-  * **[[How to work with multiple stores? (draft in progress)|Jfusion 2.x Magento How to work with multiple stores? (draft in progress)]]**
+  * **[[Magento |Jfusion 2.x Magento Configuration Options]]**
+    * **[[Before you begin|Jfusion 2.x Magento Before you begin]]**
+    * **[[Setting up cookies in Magento|Jfusion 2.x Magento Setting up cookies in Magento]]**
+    * **[[Configuring the API user and Key in Magento|Jfusion 2.x Magento Configuring the API user and Key in Magento]]**
+    * **[[Disabling the 'validate REMOTE_ADDR' setting in Magento|Jfusion 2.x Magento Disabling the 'validate REMOTE_ADDR' setting in Magento]]**
+    * **[[How to disable the user registration in Magento?|Jfusion 2.x Magento How to disable the user registration in Magento?]]**
+    * **[[How to work with multiple stores?|Jfusion 2.x Magento How to work with multiple stores?]]**
 
 ##MediaWiki
   * **[[Configuration Options|Jfusion 2.x MediaWiki Configuration Options]]**
